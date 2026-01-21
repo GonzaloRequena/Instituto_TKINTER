@@ -1,0 +1,3 @@
+Desarrollar una aplicación en Python usando Custom Tkinter para gestionar la información y actividades de un instituto. La aplicación debe permitir gestionar a las personas (alumnado, profesorado y dirección del centro), aulas, materiales, asignaturas, clases y convocatorias. Se debe implementar una base de datos con sqlite3 para almacenar toda la información y controlar errores en las operaciones.
+
+Hecho por Gonzalo Requena Eslava

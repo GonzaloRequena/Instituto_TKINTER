@@ -1,0 +1,8 @@
+INFORME ACADÉMICO - Gestion_Instituto_MVC
+==============================================================================================================
+ALUMNO                         | AÑO          | ASIGNATURA                | CONV.           | NOTA
+--------------------------------------------------------------------------------------------------------------
+Martínez Sanz, Pedro           | 2024-2025    | Sistemas Informáticos     | 1ª Eva          | 8.0  
+Pérez García, Juan             | 2025-2026    | Sistemas de Gestión Empre | 1ª Eva          | 4.0  
+Pérez García, Juan             | 2025-2026    | Sistemas de Gestión Empre | Final           | 7.0  
+Pérez García, Juan             | 2025-2026    | Desarrollo de Interfaces  | Extraordinaria  | 8.0  

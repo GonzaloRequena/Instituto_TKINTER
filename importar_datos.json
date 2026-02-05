@@ -1,0 +1,108 @@
+{
+  "aulas": [
+    {"nombre": "Aula 101", "capacidad": 30},
+    {"nombre": "Aula 102", "capacidad": 25},
+    {"nombre": "Laboratorio de Informática", "capacidad": 20},
+    {"nombre": "Taller de Robótica", "capacidad": 15},
+    {"nombre": "Salón de Actos", "capacidad": 100}
+  ],
+  "asignaturas": [
+    {"nombre": "Sistemas de Gestión Empresarial", "departamento": "Informática"},
+    {"nombre": "Desarrollo de Interfaces", "departamento": "Informática"},
+    {"nombre": "Programación Multimedia", "departamento": "Informática"},
+    {"nombre": "Bases de Datos", "departamento": "Informática"},
+    {"nombre": "Sistemas Informáticos", "departamento": "Informática"},
+    {"nombre": "Inglés Técnico", "departamento": "Idiomas"},
+    {"nombre": "Empresa e Iniciativa Emprendedora", "departamento": "FOL"}
+  ],
+  "profesores": [
+    {
+      "dni": "11111111A",
+      "nombre": "Carlos",
+      "apellidos": "García Mármol",
+      "email": "carlos.garcia@instituto.com",
+      "departamento": "Informática"
+    },
+    {
+      "dni": "22222222B",
+      "nombre": "Ana",
+      "apellidos": "López Ruiz",
+      "email": "ana.lopez@instituto.com",
+      "departamento": "Informática"
+    },
+    {
+      "dni": "33333333C",
+      "nombre": "Roberto",
+      "apellidos": "Sánchez Pozo",
+      "email": "roberto.sanchez@instituto.com",
+      "departamento": "Informática"
+    }
+  ],
+  "alumnos": [
+    {
+      "dni": "44444444D",
+      "nombre": "Juan",
+      "apellidos": "Pérez García",
+      "email": "juan.perez@alumno.es",
+      "num_expediente": "EXP2025001",
+      "anio_academico": "2025-2026"
+    },
+    {
+      "dni": "55555555E",
+      "nombre": "María",
+      "apellidos": "Rodríguez López",
+      "email": "maria.rodriguez@alumno.es",
+      "num_expediente": "EXP2025002",
+      "anio_academico": "2025-2026"
+    },
+    {
+      "dni": "66666666F",
+      "nombre": "Pedro",
+      "apellidos": "Martínez Sanz",
+      "email": "pedro.martinez@alumno.es",
+      "num_expediente": "EXP2024001",
+      "anio_academico": "2024-2025"
+    },
+    {
+      "dni": "77777777G",
+      "nombre": "Lucía",
+      "apellidos": "Gómez Fernández",
+      "email": "lucia.gomez@alumno.es",
+      "num_expediente": "EXP2024002",
+      "anio_academico": "2024-2025"
+    }
+  ],
+  "clases": [
+    {
+      "prof_dni": "11111111A",
+      "asig_nombre": "Sistemas de Gestión Empresarial",
+      "aula_nombre": "Laboratorio de Informática",
+      "anio": "2025-2026"
+    },
+    {
+      "prof_dni": "22222222B",
+      "asig_nombre": "Desarrollo de Interfaces",
+      "aula_nombre": "Aula 101",
+      "anio": "2025-2026"
+    },
+    {
+      "prof_dni": "33333333C",
+      "asig_nombre": "Bases de Datos",
+      "aula_nombre": "Aula 102",
+      "anio": "2024-2025"
+    },
+    {
+      "prof_dni": "11111111A",
+      "asig_nombre": "Sistemas Informáticos",
+      "aula_nombre": "Laboratorio de Informática",
+      "anio": "2024-2025"
+    }
+  ],
+  "materiales": [
+    {"aula_nombre": "Laboratorio de Informática", "nombre": "Servidor Dell R740", "estado": "Nuevo"},
+    {"aula_nombre": "Laboratorio de Informática", "nombre": "Rack de Comunicaciones", "estado": "Usado"},
+    {"aula_nombre": "Aula 101", "nombre": "Proyector Epson", "estado": "Nuevo"},
+    {"aula_nombre": "Aula 102", "nombre": "Pizarra Digital Smart", "estado": "Reparado"},
+    {"aula_nombre": "Taller de Robótica", "nombre": "Kit Arduino Mega x10", "estado": "Nuevo"}
+  ]
+}
